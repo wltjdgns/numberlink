@@ -10,11 +10,34 @@
   function load() {
     if (loaded) return;
     loaded = true;
+    hideUnfilled();
     var s = document.createElement('script');
     s.async = true;
     s.crossOrigin = 'anonymous';
     s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + CLIENT;
     document.head.appendChild(s);
+  }
+
+  // 애드센스는 광고의 모든 조상 요소에 height:auto !important 를 건다. #root 까지 바뀌면 화면 높이에 맞춰 그리는
+  // 게임 판이 0 높이가 되므로, 조상들의 원래 높이를 지켜 둔다(광고 자리 자체는 건드리지 않는다).
+  function keepHeight(p) {
+    if (p.__adsKept || typeof MutationObserver === 'undefined') return;
+    p.__adsKept = true;
+    var orig = p.style.getPropertyValue('height'), prio = p.style.getPropertyPriority('height');
+    new MutationObserver(function () {
+      var v = p.style.getPropertyValue('height'), pr = p.style.getPropertyPriority('height');
+      if (v === 'auto' && pr === 'important') {
+        if (orig) p.style.setProperty('height', orig, prio); else p.style.removeProperty('height');
+      } else { orig = v; prio = pr; }
+    }).observe(p, { attributes: true, attributeFilter: ['style'] });
+  }
+  function guard(el) { for (var p = el.parentNode; p && p.style; p = p.parentNode) keepHeight(p); }
+
+  // 채워지지 않은 광고는 빈 칸을 남기지 않는다
+  function hideUnfilled() {
+    var st = document.createElement('style');
+    st.textContent = 'ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}';
+    document.head.appendChild(st);
   }
 
   // el 안에 광고 하나를 넣는다. 번호가 없으면 false 를 돌려주고 el 은 건드리지 않는다.
@@ -27,6 +50,7 @@
     var slot = slotFor(place);
     if (!slot) return false;
     load();
+    guard(el);
     var ins = document.createElement('ins');
     ins.className = 'adsbygoogle';
     ins.style.display = 'block';
