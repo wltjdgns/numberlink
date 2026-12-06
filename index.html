@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>숫자 잇기 - 친구와 겨루는 중간 광고 없는 숫자 잇기 퍼즐</title>
+    <meta name="description" content="중간 광고 없이 즐기는 숫자 잇기 퍼즐. 같은 숫자끼리 선으로 잇고 모든 칸을 채워요. 네 가지 크기, 다섯 단계 난이도로 혼자 풀거나 친구와 같은 퍼즐로 겨뤄 보세요.">
+    <meta name="theme-color" content="#16121C">
+    <link rel="canonical" href="https://jikeho.com/numberlink/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jikeho.com/numberlink/">
+    <meta property="og:title" content="숫자 잇기 - 친구와 겨루는 중간 광고 없는 숫자 잇기 퍼즐">
+    <meta property="og:description" content="같은 숫자끼리 선으로 잇고 모든 칸을 채워요. 혼자 풀거나 친구와 같은 퍼즐로 겨뤄 보세요.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>(function(){var t="dark";try{t=localStorage.getItem("theme")||"dark";}catch(e){}document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");})();</script>
+    <link rel="stylesheet" href="tokens.css?v=1">
+    <style>
+        html, body, #root { margin: 0; height: 100%; height: 100dvh; }
+    </style>
+    <script>(function(){var m=document.querySelector('meta[name="theme-color"]');function sync(){m.setAttribute("content",getComputedStyle(document.documentElement).getPropertyValue("--paper-warm").trim()||"#16121C");}sync();window.addEventListener("jikeho-theme",sync);})();</script>
+</head>
+<body>
+    <div style="display:none;">
+        <h1>숫자 잇기 - 친구와 겨루는 중간 광고 없는 무료 온라인 숫자 잇기 퍼즐</h1>
+        <p>중간 광고 없이 즐기는 숫자 잇기 퍼즐이에요. 혼자서 차분히 풀 수도 있고, 친구와 같은 퍼즐을 동시에 풀며 겨룰 수도 있어요.</p>
+        <h2>주요 기능</h2>
+        <ul>
+            <li><strong>혼자 풀기:</strong> 작음(5×5)부터 아주 큼(10×13)까지 네 가지 크기와 아주 쉬움부터 아주 어려움까지 다섯 단계 난이도를 골라 풀고 기록을 남겨요.</li>
+            <li><strong>친구와 겨루기:</strong> 방을 만들어 친구와 같은 퍼즐을 동시에 풀고 누가 먼저 끝내는지 겨뤄요. 방 안에서 채팅도 돼요.</li>
+            <li><strong>중간 광고 없음:</strong> 푸는 도중에 광고가 끼어들지 않아요.</li>
+        </ul>
+        <h2>숫자 잇기 하는 법</h2>
+        <p>판 위에 같은 숫자가 두 개씩 있어요. 같은 숫자끼리 가로세로로 움직이는 선으로 이어요. 선끼리는 엇갈리거나 한 칸을 같이 쓸 수 없고, 다 풀면 모든 칸이 선으로 채워져요. 모든 퍼즐은 답이 하나뿐이고 찍지 않고 풀 수 있어요.</p>
+        <p>숫자나 그리던 선의 끝에서 끌어서 선을 그려요. 왔던 길로 되돌아가면 선이 줄어들고, 다른 선을 지나가면 그 선이 거기서 끊겨요. 숫자를 한 번 누르면 그 쌍의 선이 지워져요. 컴퓨터에서는 오른쪽 클릭으로 선을 지우고 Ctrl+Z로 되돌려요. 게임은 그은 선이 답과 맞는지 알려 주지 않아요. 혼자 풀 때는 코인으로 선 힌트나 틀린 선 확인을 쓸 수 있어요.</p>
+    </div>
+    <div id="root"></div>
+    <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+    <script src="ads.js?v=2"></script>
+    <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-database-compat.js"></script>
+    <script src="firebase.js?v=1"></script>
+    <script src="core/coin-rules.js?v=1"></script>
+    <script src="coins.js?v=1"></script>
+    <script src="hub.js?v=1" data-default-y="0.15"></script>
+    <script src="core/numberlink.js?v=1"></script>
+    <script src="multiplayer.js?v=1"></script>
+    <script src="core/game-state.js?v=1"></script>
+    <script src="core/records.js?v=1"></script>
+    <script src="core/room-rules.js?v=1"></script>
+    <script type="text/babel" src="components/use-breakpoint.jsx?v=1"></script>
+    <script type="text/babel" src="components/numberlink-board.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-game.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-main.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-result.jsx?v=1"></script>
+    <script type="text/babel" src="components/screens-lobby.jsx?v=1"></script>
+    <script type="text/babel" src="app.jsx?v=1"></script>
+</body>
+</html>

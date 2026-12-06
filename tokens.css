@@ -1,0 +1,137 @@
+/* ==========================================================================
+   숫자 잇기 — Design Tokens
+   어두운 자두빛 종이 + 연보라 강조 + 열두 가지 선 색
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Palette ------------------------------------------------------------- */
+  --paper:         #1E1926;   /* 게임 바탕, 카드, 입력칸 */
+  --paper-warm:    #16121C;   /* 화면 배경, 보조 버튼 */
+  --paper-dark:    #2E2738;   /* 진행 막대 바탕, 배지 */
+  --hairline:      #4A4057;   /* 테두리 */
+
+  --accent:        #C9A8FF;   /* 주 버튼, 선택된 탭 (위에 --paper 글자) */
+  --accent-deep:   #A983EE;
+  --accent-bright: #E2D0FF;
+
+  --mark:          #A8D8C8;   /* 내 채팅, 준비 배지 (위에 --paper 글자) */
+  --mark-light:    #6FA594;   /* 진행 막대 */
+
+  --danger:        #FF7D8A;   /* 오류, 틀린 선 */
+
+  --coin:          #F2C14E;
+
+  --ink:           #F1ECF6;   /* 글자 */
+  --ink-soft:      #CFC5DA;
+  --ink-mute:      #A497B3;
+
+  /* Board --------------------------------------------------------------- */
+  --board:         #17131D;
+  --grid:          #2E2638;   /* 칸 선 */
+  --end-ink:       #16121C;   /* 끝점 숫자 (밝은 색 위) */
+  --done-ring:     #F1ECF6;   /* 이어진 쌍의 끝점 고리 */
+  --refuse:        #F1ECF6;   /* 막힌 칸 알림 */
+  --scrim:         #0B080F;
+
+  /* 쌍 색 (선과 끝점), --end-ink 숫자와 4.5:1 이상, 판 바탕과 3:1 이상 */
+  --c0:            #FF6B6B;
+  --c1:            #5AA9FF;
+  --c2:            #5FD37A;
+  --c3:            #FFD84D;
+  --c4:            #FF9A3C;
+  --c5:            #4FE0E0;
+  --c6:            #F06BDB;
+  --c7:            #D9A86C;
+  --c8:            #B08CFF;
+  --c9:            #B6E35A;
+  --c10:           #FF9EC4;
+  --c11:           #C8C8D0;
+
+  /* Type ---------------------------------------------------------------- */
+  --font-display: "IBM Plex Sans KR", "Pretendard", sans-serif;
+  --font-body:    "IBM Plex Sans KR", "Pretendard", sans-serif;
+  --font-en:      "DM Serif Display", "Hahmlet", Georgia, serif;
+  --font-num:     "IBM Plex Sans KR", "Pretendard", sans-serif;
+  --font-num-weight: 700;
+  --font-mono:    "JetBrains Mono", "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Radius -------------------------------------------------------------- */
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-full: 999px;
+
+  /* 게임 허브 목록(hub.js) — 이 게임 색을 가리키는 --hub-* 변수, 새 색은 두지 않는다 */
+  --hub-backdrop:    color-mix(in srgb, var(--scrim) 70%, transparent);
+  --hub-surface:     var(--paper);
+  --hub-surface-alt: var(--paper-dark);
+  --hub-text:        var(--ink);
+  --hub-text-mute:   var(--ink-mute);
+  --hub-line:        var(--hairline);
+  --hub-accent:      var(--accent);
+  --hub-accent-text: var(--paper);
+  --hub-button-bg:   var(--paper-warm);
+  --hub-button-text: var(--ink);
+  --hub-radius:      var(--r-md);
+  --hub-font:        var(--font-body);
+}
+
+/* 밝은 화면 — 따뜻한 흰 종이 + 짙은 자두빛 글자 + 진한 보라 강조 (변수는 위와 같다) */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --paper:         #FFFDF9;
+  --paper-warm:    #F3EEE6;
+  --paper-dark:    #E5DDD2;
+  --hairline:      #C9BDAE;
+
+  --accent:        #5B37A8;   /* 위에 --paper 글자 */
+  --accent-deep:   #472A86;
+  --accent-bright: #8A66D6;
+
+  --mark:          #2F6B5A;   /* 위에 --paper 글자 */
+  --mark-light:    #5E9887;
+
+  --danger:        #C0283A;
+
+  --coin:          #B5850F;
+
+  --ink:           #221A2C;
+  --ink-soft:      #463A52;
+  --ink-mute:      #6A5E76;
+
+  --board:         #FFFEFB;
+  --grid:          #E4DCD0;
+  --end-ink:       #FFFFFF;   /* 끝점 숫자 (진한 색 위) */
+  --done-ring:     #221A2C;
+  --refuse:        #221A2C;
+  --scrim:         #E8E1D8;   /* 밝은 덮개: 위 글자는 --ink-soft, --accent */
+
+  --c0:            #C62828;
+  --c1:            #1F5FBF;
+  --c2:            #1E7D34;
+  --c3:            #8A6D00;
+  --c4:            #B85400;
+  --c5:            #00727A;
+  --c6:            #A3268F;
+  --c7:            #7A4E1E;
+  --c8:            #6A3FC4;
+  --c9:            #4D7300;
+  --c10:           #B8326B;
+  --c11:           #55555F;
+
+  --hub-backdrop:  color-mix(in srgb, var(--ink) 40%, transparent);
+}
+
+/* Pretendard webfont */
+@font-face {
+  font-family: "Pretendard";
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+}
+
+input::placeholder { color: var(--ink-mute); opacity: 1; }
