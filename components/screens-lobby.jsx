@@ -268,7 +268,7 @@ function LobbyScreen({ user, notice = '', onJoined, onBack }) {
   return (
     <ScreenPage>
       <div style={{ textAlign: 'center', marginBottom: 8 }}>
-        <h1 style={{ ...LB_title, fontSize: 26 }}>같이 풀기</h1>
+        <h1 style={{ ...LB_title, fontSize: 26 }}>멀티플레이</h1>
         <p style={{ ...LB_note, marginTop: 6 }}>같은 퍼즐을 먼저 다 이으면 이겨요.</p>
       </div>
       <LB_Error>{!prompt && error}</LB_Error>

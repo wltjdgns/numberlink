@@ -3,20 +3,20 @@
   if (window.GameHub) return;
 
   var GAMES = [
-    { id: 'appleapple', name: '사과사과게임', path: '/appleapple/', blurb: '합이 10이 되게 사과를 묶어 지우기' },
-    { id: 'sudoku', name: '스도쿠', path: '/sudoku/', blurb: '혼자 풀거나 친구와 겨루기' },
-    { id: 'nonogram', name: '노노그램', path: '/nonogram/', blurb: '숫자 단서로 칸 칠하기' },
-    { id: 'slitherlink', name: '슬리더링크', path: '/slitherlink/', blurb: '선을 이어 하나의 고리 만들기' },
+    { id: 'appleapple', name: '멀티 사과게임', path: '/appleapple/', blurb: '숫자 사과를 묶어 10 만들기' },
+    { id: 'sudoku', name: '스도쿠', path: '/sudoku/', blurb: '혼자 풀어도, 친구랑 붙어도 되는 스도쿠' },
+    { id: 'nonogram', name: '노노그램', path: '/nonogram/', blurb: '숫자만 보고 칸을 칠해요' },
+    { id: 'slitherlink', name: '슬리더링크', path: '/slitherlink/', blurb: '선을 이어 고리 하나를 만들어요' },
     { id: 'minesweeper', name: '지뢰찾기', path: '/minesweeper/', blurb: '찍을 일 없는 지뢰찾기' },
     { id: 'hashi', name: '다리 놓기', path: '/hashi/', blurb: '섬과 섬을 다리로 잇기' },
     { id: 'killersudoku', name: '킬러 스도쿠', path: '/killersudoku/', blurb: '묶음의 합까지 맞추는 스도쿠' },
     { id: 'kakuro', name: '가쿠로', path: '/kakuro/', blurb: '합이 맞게 숫자 채우기' },
     { id: 'numberlink', name: '숫자 잇기', path: '/numberlink/', blurb: '같은 숫자끼리 선으로 잇기' },
-    { id: 'colorstop', name: '색깔 정류장', path: '/colorstop/', blurb: '색이 맞는 마차에 태우기' },
-    { id: 'mergedrop', name: '행성 합치기', path: '/mergedrop/', blurb: '떨어뜨려 같은 것끼리 합치기' },
-    { id: 'solitaire', name: '솔리테어', path: '/solitaire/', blurb: '모든 판이 풀리는 카드 놀이' },
-    { id: 'sports', name: '마법 학교 운동회', path: '/sports/', blurb: '골프·승부차기·농구·야구 네 종목' },
-    { id: 'digdeep', name: '지하 수정 캐기', path: '/digdeep/', blurb: '지하를 파 내려가 수정 캐기' },
+    { id: 'colorstop', name: '등굣길 마차', path: '/colorstop/', blurb: '같은 색 마차에 학생을 태워 보내요' },
+    { id: 'mergedrop', name: '행성 합치기', path: '/mergedrop/', blurb: '떨어뜨리고 합쳐서 태양까지' },
+    { id: 'solitaire', name: '솔리테어', path: '/solitaire/', blurb: '어느 판이든 끝까지 풀려요' },
+    { id: 'sports', name: '마법 운동회', path: '/sports/', blurb: '골프, 승부차기, 농구, 야구 한 판씩' },
+    { id: 'digdeep', name: '광부 시뮬레이터', path: '/digdeep/', blurb: '등불이 꺼지기 전에 캐고 올라와요' },
   ];
 
   // 색과 모양은 페이지 :root 의 --hub-* 변수를 따른다. 정의하지 않은 변수는 아래 중립 값을 쓴다.
