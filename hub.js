@@ -19,7 +19,7 @@
     { id: 'mergedrop', name: '행성 합치기', path: '/mergedrop/', blurb: '떨어뜨리고 합쳐서 태양까지' },
     { id: 'solitaire', name: '솔리테어', path: '/solitaire/', blurb: '어느 판이든 끝까지 풀려요' },
     { id: 'sports', name: '마법 운동회', path: '/sports/', blurb: '골프, 승부차기, 농구, 야구 한 판씩' },
-    { id: 'digdeep', name: '광부 시뮬레이터', path: '/digdeep/', blurb: '등불이 꺼지기 전에 캐고 올라와요' },
+    { id: 'digdeep', name: '별 캐는 공룡', path: '/digdeep/', blurb: '보스를 물리치고 별 수정을 찾아요' },
   ];
 
   // 색과 모양은 페이지 :root 의 --hub-* 변수를 따른다. 정의하지 않은 변수는 아래 중립 값을 쓴다.
