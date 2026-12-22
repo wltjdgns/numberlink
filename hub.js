@@ -16,7 +16,7 @@
     { id: 'secretbid', name: '비밀 입찰', path: '/secretbid/', blurb: '몰래 걸고, 겹치면 지워져요' },
     { id: 'targetnumber', name: '목표 숫자 만들기', path: '/targetnumber/', blurb: '숫자 타일을 합쳐 목표를 만들어요' },
     { id: 'mergedrop', name: '행성 합치기', path: '/mergedrop/', blurb: '떨어뜨리고 합쳐서 태양까지' },
-    { id: 'sports', name: '마법 운동회', path: '/sports/', blurb: '골프, 승부차기, 농구, 야구 한 판씩' },
+    { id: 'sports', name: '풀카운트 야구', path: '/sports/', blurb: '직접 치고 던지며 선수를 키워 리그 우승까지' },
     { id: 'digdeep', name: '별 캐는 공룡', path: '/digdeep/', blurb: '보스를 물리치고 별 수정을 찾아요' },
   ];
 
